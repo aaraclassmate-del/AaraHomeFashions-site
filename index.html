@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aara Home Fashions | Hotel and home textiles from Karur</title>
+  <meta name="description" content="Aara Home Fashions makes bed linen, pillows, duvets, bath towels, bath mats and baby textiles for five-star hotels and homes. Made in Karur, Tamil Nadu.">
+  <meta name="theme-color" content="#0E2A1C">
+  <link rel="icon" type="image/webp" href="assets/img/logo-mark.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hotel-pillows.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-intro">
+
+  <!-- Curtain intro -->
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <div class="curtain__rod"></div>
+    <div class="drape drape--left"><span class="drape__hem"></span></div>
+    <div class="drape drape--right"><span class="drape__hem"></span></div>
+    <div class="curtain__label">
+      <span class="curtain__thread"></span>
+      <div class="woven">
+        <img src="assets/img/logo-mark.webp" alt="" width="160" height="142">
+        <p class="woven__name">Aara Home Fashions</p>
+        <p class="woven__line">Hotel and home textiles, Karur</p>
+      </div>
+    </div>
+  </div>
+  <button class="skip-intro" id="skipIntro" type="button">Skip intro</button>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Aara Home Fashions, back to top">
+      <img src="assets/img/logo-mark.webp" alt="" width="54" height="48">
+      <span>Aara Home Fashions</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navList">
+        <span class="nav__bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <ul class="nav__list" id="navList">
+        <li><a href="#hotels">Hotel linen</a></li>
+        <li><a href="#baby">Baby range</a></li>
+        <li><a href="#range">Full range</a></li>
+        <li><a href="#process">How orders work</a></li>
+        <li><a class="nav__cta" href="#contact">Request a quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__copy">
+        <p class="hero__kicker">Made in Karur, Tamil Nadu</p>
+        <h1 id="heroTitle" class="hero__title">The linen behind a five&#8209;star night's sleep.</h1>
+        <p class="hero__lede">We weave and finish bed linen, pillows, duvets, bath towels and bath mats for five-star hotels, made to your room sizes, colours and wash cycles.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#contact">Request a hotel quote</a>
+          <a class="btn btn--line" href="#hotels">See the hotel range</a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img src="assets/img/hotel-pillows.webp" alt="A hotel bed made up with crisp white sheets, a white duvet and stacked pillows" width="1600" height="1067" fetchpriority="high">
+        <figcaption class="swatch-tag">
+          <span class="swatch-tag__dot" aria-hidden="true"></span>
+          White percale, hotel finish
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Credentials strip -->
+    <section class="proof" aria-label="Why hotels work with us">
+      <ul class="proof__list">
+        <li><strong>Five-star hotel supply</strong><span>Bed and bath linen in daily use at luxury properties</span></li>
+        <li><strong>Karur, India's textile town</strong><span>Close to the looms, dye houses and finishers we rely on</span></li>
+        <li><strong>Your specs, your label</strong><span>Custom sizes, colours, piping and woven or embroidered logos</span></li>
+      </ul>
+    </section>
+
+    <!-- Hotel range -->
+    <section class="hotels" id="hotels" aria-labelledby="hotelsTitle">
+      <div class="section-head">
+        <h2 id="hotelsTitle">Hotel linen</h2>
+        <p>Five things every room needs, built to survive hundreds of commercial washes and still feel new to the guest.</p>
+      </div>
+
+      <div class="ledger" data-ledger>
+        <div class="ledger__media" aria-hidden="true">
+          <img data-ledger-img src="assets/img/hotel-bed.webp" alt="" width="1600" height="1067" loading="lazy">
+        </div>
+        <ul class="ledger__list" role="list">
+          <li>
+            <button class="ledger__item is-active" type="button" aria-pressed="true" data-img="assets/img/hotel-bed.webp">
+              <span class="ledger__name">Bed sheets &amp; pillowcases</span>
+              <span class="ledger__spec">Flat and fitted sheets, shams and pillowcases in percale or sateen. Plain white, satin stripe or dobby.</span>
+            </button>
+          </li>
+          <li>
+            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/pillow.webp">
+              <span class="ledger__name">Pillows</span>
+              <span class="ledger__spec">Microfibre and hollow-fibre fills in soft, medium and firm, with zipped protectors for longer life.</span>
+            </button>
+          </li>
+          <li>
+            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/white-bed.webp">
+              <span class="ledger__name">Duvets &amp; duvet covers</span>
+              <span class="ledger__spec">Box-stitched duvets in room-matched weights, with covers in the same weave as your sheets.</span>
+            </button>
+          </li>
+          <li>
+            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/bathroom.webp">
+              <span class="ledger__name">Bath towels</span>
+              <span class="ledger__spec">Bath sheets, bath, hand and face towels in combed cotton terry, with dobby borders and logo options.</span>
+            </button>
+          </li>
+          <li>
+            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/bathtub.webp">
+              <span class="ledger__name">Bath mats</span>
+              <span class="ledger__spec">Heavy terry and loop-pile mats that dry fast and stay flat on wet marble.</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Baby -->
+    <section class="baby" id="baby" aria-labelledby="babyTitle">
+      <figure class="baby__media">
+        <img src="assets/img/baby-feet.webp" alt="A newborn's feet peeking out of a soft white blanket" width="1600" height="1067" loading="lazy">
+      </figure>
+      <div class="baby__copy">
+        <h2 id="babyTitle">Softer, for the smallest guests</h2>
+        <p>The same care we put into hotel linen goes into our baby range: soft cottons, gentle finishes and seams that sit flat against skin.</p>
+        <ul class="tick-list">
+          <li>Muslin swaddles and wraps</li>
+          <li>Crib sheets and cot bumpers</li>
+          <li>Hooded towels and washcloths</li>
+          <li>Baby blankets and quilts</li>
+        </ul>
+        <a class="btn btn--line" href="#contact">Ask about the baby range</a>
+      </div>
+    </section>
+
+    <!-- Full range by room -->
+    <section class="range" id="range" aria-labelledby="rangeTitle">
+      <div class="section-head section-head--light">
+        <h2 id="rangeTitle">Everything in fabric, room by room</h2>
+        <p>Beyond the hotel range, we make textiles for every room of a home or a property.</p>
+      </div>
+
+      <div class="rooms" data-tabs>
+        <div class="rooms__tabs" role="tablist" aria-label="Rooms">
+          <button role="tab" id="tab-bed" aria-controls="panel-bed" aria-selected="true">Bedroom</button>
+          <button role="tab" id="tab-bath" aria-controls="panel-bath" aria-selected="false" tabindex="-1">Bath &amp; spa</button>
+          <button role="tab" id="tab-kitchen" aria-controls="panel-kitchen" aria-selected="false" tabindex="-1">Kitchen &amp; dining</button>
+          <button role="tab" id="tab-window" aria-controls="panel-window" aria-selected="false" tabindex="-1">Window, wall &amp; furniture</button>
+          <button role="tab" id="tab-floor" aria-controls="panel-floor" aria-selected="false" tabindex="-1">Floor</button>
+        </div>
+
+        <div class="rooms__panel" role="tabpanel" id="panel-bed" aria-labelledby="tab-bed">
+          <img src="assets/img/hero-suite.webp" alt="A made-up hotel bedroom with a grey bed runner" width="1600" height="1067" loading="lazy">
+          <ul>
+            <li>Bed sheets and pillowcases, fitted and flat sheets, shams</li>
+            <li>Duvet covers, quilts and comforters</li>
+            <li>Blankets, bed throws and bedspreads</li>
+            <li>Pillows, cushions and cushion covers</li>
+            <li>Mattress protectors, covers and bed skirts</li>
+          </ul>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-bath" aria-labelledby="tab-bath" hidden>
+          <img src="assets/img/spa.webp" alt="A spa guest relaxing with a towel wrapped around her hair" width="1400" height="933" loading="lazy">
+          <ul>
+            <li>Bath towels, hand towels and washcloths in terry or waffle weave</li>
+            <li>Bathrobes</li>
+            <li>Bath mats and bath rugs</li>
+            <li>Shower curtains</li>
+          </ul>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-kitchen" aria-labelledby="tab-kitchen" hidden>
+          <img src="assets/img/dining.webp" alt="A bright dining room with green chairs around a long table" width="1600" height="1067" loading="lazy">
+          <ul>
+            <li>Tablecloths, table runners and placemats</li>
+            <li>Cloth napkins and coasters</li>
+            <li>Kitchen towels, dishcloths and tea towels</li>
+            <li>Aprons and oven mitts</li>
+          </ul>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-window" aria-labelledby="tab-window" hidden>
+          <img src="assets/img/curtains.webp" alt="Floor-length grey curtains beside a hotel bed" width="1600" height="1067" loading="lazy">
+          <ul>
+            <li>Curtains, drapes, valances, blinds and shades</li>
+            <li>Upholstery fabrics, sofa throws and chair covers</li>
+            <li>Wall hangings, tapestries and fabric wall coverings</li>
+          </ul>
+        </div>
+        <div class="rooms__panel" role="tabpanel" id="panel-floor" aria-labelledby="tab-floor" hidden>
+          <img src="assets/img/rug.webp" alt="A woven rug partly rolled up on a wooden floor" width="1600" height="1067" loading="lazy">
+          <ul>
+            <li>Carpets and rugs</li>
+            <li>Floor mats and runners</li>
+            <li>Door mats for lobbies and entrances</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process" aria-labelledby="processTitle">
+      <div class="section-head">
+        <h2 id="processTitle">How a hotel order works</h2>
+        <p>From the first room count to the last carton, one team looks after your order.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Tell us about your rooms</h3>
+          <p>Share bed sizes, room count, colours and how your laundry washes. We suggest fabrics and weights to match.</p>
+        </li>
+        <li>
+          <h3>Approve samples</h3>
+          <p>You receive fabric swatches and finished samples with your logo or piping, so you can feel them before you commit.</p>
+        </li>
+        <li>
+          <h3>We make your order</h3>
+          <p>Weaving, cutting, stitching and finishing in Karur, with checks at each stage against your approved sample.</p>
+        </li>
+        <li>
+          <h3>Packed and delivered</h3>
+          <p>Each piece is inspected, folded and packed by room or by floor, ready for your housekeeping team.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact__info">
+        <h2 id="contactTitle">Request a quote</h2>
+        <p>Tell us what you need and we'll reply with fabric options, samples and pricing.</p>
+
+        <div class="addresses">
+          <address>
+            <h3>Office</h3>
+            #24, First Floor,<br>
+            Kamatchi Amman Kovil 2nd Cross Street,<br>
+            Karur 639 001
+            <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Kamatchi+Amman+Kovil+2nd+Cross+Street+Karur+639001" target="_blank" rel="noopener">Open in Google Maps</a>
+          </address>
+          <address>
+            <h3>Unit</h3>
+            SF No. 202, Rayanur Road,<br>
+            T. Chellandipalayam,<br>
+            Karur 639 003
+            <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Rayanur+Road+Chellandipalayam+Karur+639003" target="_blank" rel="noopener">Open in Google Maps</a>
+          </address>
+        </div>
+
+        <ul class="reach">
+          <li><span>Mobile</span><a href="tel:+918838479961">+91 88384 79961</a></li>
+          <li><span>Office</span><a href="tel:+919944412246">+91 99444 12246</a></li>
+          <li><span>Email</span><a href="mailto:info@aarahomefashions.com">info@aarahomefashions.com</a></li>
+        </ul>
+        <p class="proprietor">G. Dineshram, Proprietor</p>
+      </div>
+
+      <form class="enquiry" id="enquiry" novalidate>
+        <div class="field">
+          <label for="fName">Your name</label>
+          <input id="fName" name="name" type="text" autocomplete="name" required>
+          <p class="field__error" id="fNameErr" hidden>Enter your name so we know who to reply to.</p>
+        </div>
+        <div class="field">
+          <label for="fOrg">Hotel or company <span class="optional">(optional)</span></label>
+          <input id="fOrg" name="org" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="fPhone">Phone or email</label>
+          <input id="fPhone" name="contact" type="text" autocomplete="tel" required>
+          <p class="field__error" id="fPhoneErr" hidden>Add a phone number or email address so we can reply.</p>
+        </div>
+        <fieldset class="field">
+          <legend>What are you looking for?</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="need" value="Bed linen"><span>Bed linen</span></label>
+            <label><input type="checkbox" name="need" value="Pillows &amp; duvets"><span>Pillows &amp; duvets</span></label>
+            <label><input type="checkbox" name="need" value="Bath towels &amp; mats"><span>Bath towels &amp; mats</span></label>
+            <label><input type="checkbox" name="need" value="Baby range"><span>Baby range</span></label>
+            <label><input type="checkbox" name="need" value="Other home textiles"><span>Other home textiles</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="fMsg">Details <span class="optional">(optional)</span></label>
+          <textarea id="fMsg" name="message" rows="4" placeholder="e.g. 120 rooms, king and twin beds, white with green piping"></textarea>
+        </div>
+        <div class="enquiry__actions">
+          <button class="btn btn--solid" type="submit" data-send="whatsapp">Send on WhatsApp</button>
+          <button class="btn btn--line" type="submit" data-send="email">Send by email</button>
+        </div>
+        <p class="enquiry__note" id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/img/logo-full.webp" alt="Aara Home Fashions" width="160" height="139" loading="lazy">
+    <p>Hotel and home textiles, made in Karur, Tamil Nadu.</p>
+    <p class="site-footer__small">&copy; <span id="year">2026</span> Aara Home Fashions</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/918838479961" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

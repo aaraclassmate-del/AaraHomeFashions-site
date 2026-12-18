@@ -69,8 +69,7 @@
   }
 
   /* ---------- Room tabs (WAI-ARIA tabs pattern) ---------- */
-  const tabsRoot = document.querySelector('[data-tabs]');
-  if (tabsRoot) {
+  document.querySelectorAll('[data-tabs]').forEach((tabsRoot) => {
     const tabs = [...tabsRoot.querySelectorAll('[role="tab"]')];
     const activate = (tab, focus) => {
       tabs.forEach((t) => {
@@ -91,7 +90,7 @@
         }
       });
     });
-  }
+  });
 
   /* ---------- Enquiry form: WhatsApp or email ---------- */
   const form = document.getElementById('enquiry');

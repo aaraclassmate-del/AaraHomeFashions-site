@@ -185,7 +185,7 @@ body.is-intro:not(.is-revealing) .hero__media { opacity: 0; transform: scale(1.0
   backdrop-filter: saturate(1.2) blur(10px);
   border-bottom: 1px solid rgba(75, 39, 22, .1);
 }
-.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--walnut); font-family: var(--font-display); font-size: 1.2rem; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--walnut); font-family: var(--font-display); font-size: 1.2rem; }
 .brand img { width: 46px; height: auto; }
 .nav__list { display: flex; align-items: center; gap: .25rem; list-style: none; margin: 0; padding: 0; }
 .nav__list a { white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .85rem; color: var(--ink); text-decoration: none; font-weight: 500; border-radius: 999px; transition: background-color .2s; }
@@ -194,7 +194,7 @@ body.is-intro:not(.is-revealing) .hero__media { opacity: 0; transform: scale(1.0
 .nav__list .nav__cta:hover { background: #17652A; }
 .nav__toggle { display: none; }
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .nav__toggle {
     display: grid; place-items: center; width: 48px; height: 48px; cursor: pointer;
     background: transparent; border: 1px solid rgba(75,39,22,.25); border-radius: 50%;
@@ -298,6 +298,41 @@ section { scroll-margin-top: 80px; }
   content: ""; position: absolute; left: 0; top: .3em; width: 1.1rem; height: 1.1rem; border-radius: 50%;
   background: var(--leaf) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M4 8.5 7 11l5-6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center / 80% no-repeat;
 }
+
+/* ---------- Kitchen linen sets ---------- */
+.kitchen { padding: clamp(4rem, 9vw, 8rem) var(--gutter); }
+.kitchen__sets { max-width: var(--maxw); margin: 0 auto; }
+.kset { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+.kset [role="tab"] {
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: .8rem; align-items: center;
+  min-height: 56px; padding: .6rem 1.2rem .6rem .8rem; border-radius: 14px; cursor: pointer; text-align: left;
+  font: inherit; color: var(--ink); background: #fff; border: 1.5px solid #D6D0C8;
+  transition: border-color .2s, box-shadow .2s, background-color .2s;
+}
+.kset [role="tab"]:hover { border-color: var(--walnut); }
+.kset [aria-selected="true"] { border-color: var(--leaf); box-shadow: 0 0 0 2px var(--leaf) inset; background: #F3F8F2; }
+.kset__dots { grid-row: 1 / 3; display: flex; }
+.kset__dots span { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.kset__dots span + span { margin-left: -8px; }
+.kset__name { font-family: var(--font-display); font-size: 1.15rem; color: var(--walnut); line-height: 1.2; }
+.kset__code { font-size: var(--step--1); color: var(--ink-soft); }
+.kpanel[hidden] { display: none; }
+.kpanel__desc { color: var(--ink-soft); margin-bottom: 1.25rem; }
+.kpanel__grid {
+  display: grid; gap: clamp(.75rem, 1.6vw, 1.25rem);
+  grid-template-columns: 0.8fr 0.9fr 1.2fr;
+  grid-template-rows: clamp(380px, 42vw, 560px) auto;
+  grid-template-areas: "apron mitt fold" "towels towels towels";
+}
+.kcard { margin: 0; background: #fff; border-radius: 8px; padding: clamp(.75rem, 1.6vw, 1.25rem); display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: .6rem; box-shadow: 0 1px 0 rgba(75,39,22,.06), 0 14px 36px -22px rgba(43,29,21,.3); animation: panel-in .5s var(--ease-out); }
+.kcard img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.kcard figcaption { font-size: var(--step--1); font-weight: 500; color: var(--ink-soft); text-align: center; }
+.kcard--apron { grid-area: apron; }
+.kcard--mitt { grid-area: mitt; }
+.kcard--fold { grid-area: fold; }
+.kcard--towels { grid-area: towels; }
+.kcard--towels img { height: auto; max-height: 440px; }
+.rooms__link { color: var(--sprout); font-weight: 600; }
 
 /* ---------- Range (rooms) ---------- */
 .range { background: var(--canopy); padding: clamp(4rem, 9vw, 8rem) var(--gutter); }
@@ -421,7 +456,13 @@ address h3 { font-size: var(--step-1); margin-bottom: .4rem; }
   .steps::before { display: none; }
   .contact { grid-template-columns: 1fr; }
 }
+@media (max-width: 760px) {
+  .kpanel__grid { grid-template-columns: 1fr 1fr; grid-template-rows: 340px auto auto; grid-template-areas: "apron mitt" "fold fold" "towels towels"; }
+  .kcard--fold img { height: auto; max-height: 360px; }
+}
 @media (max-width: 560px) {
+  .kset { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding: 2px var(--gutter); }
+  .kset [role="tab"] { flex: none; }
   .steps { grid-template-columns: 1fr; }
   .addresses { grid-template-columns: 1fr; }
   .brand span { font-size: 1.05rem; }

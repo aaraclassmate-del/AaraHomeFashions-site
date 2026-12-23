@@ -1,19 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aara Home Fashions | Hotel and home textiles from Karur</title>
   <meta name="description" content="Aara Home Fashions makes bed linen, pillows, duvets, bath towels, bath mats and baby textiles for five-star hotels and homes. Made in Karur, Tamil Nadu.">
   <meta name="theme-color" content="#0E2A1C">
-  <link rel="icon" type="image/webp" href="assets/img/logo-mark.webp">
+  <link rel="canonical" href="https://aaraclassmate-del.github.io/AaraHomeFashions-site/">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aara Home Fashions">
+  <meta property="og:title" content="Aara Home Fashions: hotel linen from Karur">
+  <meta property="og:description" content="Bed linen, pillows, duvets, towels and bath mats for five-star hotels. Design your set and work out quantities online.">
+  <meta property="og:url" content="https://aaraclassmate-del.github.io/AaraHomeFashions-site/">
+  <meta property="og:image" content="https://aaraclassmate-del.github.io/AaraHomeFashions-site/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A white pillowcase and folded towels with green trim, beside the name Aara Home Fashions">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    /* Decide before first paint whether to play the curtain: once per visit, never on a link to a
+       section, never with reduced motion. Without JavaScript the curtain simply isn't shown. */
+    (function (h) {
+      h.className = 'js';
+      var seen; try { seen = sessionStorage.getItem('aara-intro'); } catch (e) {}
+      if (seen || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      h.className = 'js is-intro';
+      setTimeout(function () { if (!window.aaraReady) h.className = 'js'; }, 4000);
+    })(document.documentElement);
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/hotel-pillows.webp">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" type="image/webp" href="assets/img/hotel-pillows.webp" imagesrcset="assets/img/hotel-pillows-640.webp 640w, assets/img/hotel-pillows-1080.webp 1080w, assets/img/hotel-pillows.webp 1600w" imagesizes="(max-width: 960px) 92vw, 55vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Aara Home Fashions",
+    "description": "Hotel and home textiles made in Karur, Tamil Nadu.",
+    "url": "https://aaraclassmate-del.github.io/AaraHomeFashions-site/",
+    "logo": "https://aaraclassmate-del.github.io/AaraHomeFashions-site/assets/img/logo-full.webp",
+    "image": "https://aaraclassmate-del.github.io/AaraHomeFashions-site/assets/img/og-image.jpg",
+    "email": "info@aarahomefashions.com",
+    "telephone": ["+91 88384 79961", "+91 99444 12246"],
+    "address": [
+      { "@type": "PostalAddress", "streetAddress": "#24, First Floor, Kamatchi Amman Kovil 2nd Cross Street", "addressLocality": "Karur", "addressRegion": "Tamil Nadu", "postalCode": "639001", "addressCountry": "IN" },
+      { "@type": "PostalAddress", "streetAddress": "SF No. 202, Rayanur Road, T. Chellandipalayam", "addressLocality": "Karur", "addressRegion": "Tamil Nadu", "postalCode": "639003", "addressCountry": "IN" }
+    ]
+  }
+  </script>
 </head>
-<body class="is-intro">
+<body>
 
   <!-- Curtain intro -->
   <div class="curtain" id="curtain" aria-hidden="true">
@@ -23,8 +63,8 @@
     <div class="curtain__label">
       <span class="curtain__thread"></span>
       <div class="woven">
-        <img src="assets/img/logo-mark.webp" alt="" width="160" height="142">
-        <p class="woven__name">Aara Home Fashions</p>
+        <img src="assets/img/logo-mark.webp" alt="" width="320" height="285">
+        <p class="woven__name" translate="no">Aara Home Fashions</p>
         <p class="woven__line">Hotel and home textiles, Karur</p>
       </div>
     </div>
@@ -36,20 +76,21 @@
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="Aara Home Fashions, back to top">
       <img src="assets/img/logo-mark.webp" alt="" width="54" height="48">
-      <span>Aara Home Fashions</span>
+      <span translate="no">Aara Home Fashions</span>
     </a>
     <nav class="nav" aria-label="Main">
+      <a class="nav__cta" href="#contact">Request a quote</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navList">
         <span class="nav__bars" aria-hidden="true"></span>
         <span class="sr-only">Menu</span>
       </button>
       <ul class="nav__list" id="navList">
         <li><a href="#hotels">Hotel linen</a></li>
-        <li><a href="#baby">Baby range</a></li>
-        <li><a href="#kitchen">Kitchen linen</a></li>
+        <li><a href="#design">Design a set</a></li>
+        <li><a href="#quantities">Quantities</a></li>
         <li><a href="#range">Full range</a></li>
-        <li><a href="#process">How orders work</a></li>
-        <li><a class="nav__cta" href="#contact">Request a quote</a></li>
+        <li><a href="#kitchen">Kitchen &amp; baby</a></li>
+        <li class="nav__small"><a href="#contact">Request a quote</a></li>
       </ul>
     </nav>
   </header>
@@ -59,184 +100,279 @@
     <!-- Hero -->
     <section class="hero" aria-labelledby="heroTitle">
       <div class="hero__copy">
-        <p class="hero__kicker">Made in Karur, Tamil Nadu</p>
-        <h1 id="heroTitle" class="hero__title">The linen behind a five&#8209;star night's sleep.</h1>
-        <p class="hero__lede">We weave and finish bed linen, pillows, duvets, bath towels and bath mats for five-star hotels, made to your room sizes, colours and wash cycles.</p>
+        <h1 id="heroTitle" class="hero__title">The linen behind a five&#8209;star night’s sleep.</h1>
+        <p class="hero__lede">From our unit in Karur, Tamil Nadu, we make bed linen, pillows, duvets, bath towels and bath mats for five-star hotels, cut to your room sizes, colours and wash cycles.</p>
         <div class="hero__actions">
           <a class="btn btn--solid" href="#contact">Request a hotel quote</a>
-          <a class="btn btn--line" href="#hotels">See the hotel range</a>
+          <a class="btn btn--line" href="#design">Design your linen</a>
         </div>
       </div>
       <figure class="hero__media">
-        <img src="assets/img/hotel-pillows.webp" alt="A hotel bed made up with crisp white sheets, a white duvet and stacked pillows" width="1600" height="1067" fetchpriority="high">
-        <figcaption class="swatch-tag">
-          <span class="swatch-tag__dot" aria-hidden="true"></span>
-          White percale, hotel finish
-        </figcaption>
+        <img src="assets/img/hotel-pillows.webp" srcset="assets/img/hotel-pillows-640.webp 640w, assets/img/hotel-pillows-1080.webp 1080w, assets/img/hotel-pillows.webp 1600w" sizes="(max-width: 960px) 92vw, 55vw" alt="A hotel bed made up with crisp white sheets, a white duvet and stacked pillows" width="1600" height="1067" fetchpriority="high">
       </figure>
     </section>
 
     <!-- Credentials strip -->
     <section class="proof" aria-label="Why hotels work with us">
       <ul class="proof__list">
-        <li><strong>Five-star hotel supply</strong><span>Bed and bath linen in daily use at luxury properties</span></li>
-        <li><strong>Karur, India's textile town</strong><span>Close to the looms, dye houses and finishers we rely on</span></li>
+        <li><strong>Hotels come first</strong><span>Bed and bath linen for five-star rooms is our main line of work</span></li>
+        <li><strong>Karur, India’s textile town</strong><span>Our office and our unit are both here</span></li>
         <li><strong>Your specs, your label</strong><span>Custom sizes, colours, piping and woven or embroidered logos</span></li>
       </ul>
     </section>
 
     <!-- Hotel range -->
     <section class="hotels" id="hotels" aria-labelledby="hotelsTitle">
-      <div class="section-head">
-        <h2 id="hotelsTitle">Hotel linen</h2>
-        <p>Five things every room needs, built to survive hundreds of commercial washes and still feel new to the guest.</p>
-      </div>
-
       <div class="ledger" data-ledger>
         <div class="ledger__media" aria-hidden="true">
-          <img data-ledger-img src="assets/img/hotel-bed.webp" alt="" width="1600" height="1067" loading="lazy">
+          <img class="is-active" data-ledger-img="0" src="assets/img/item-bed.webp" srcset="assets/img/item-bed-640.webp 640w, assets/img/item-bed.webp 1000w" sizes="(max-width: 960px) 92vw, 640px" alt="" width="1000" height="1100" loading="lazy">
+          <img data-ledger-img="1" src="assets/img/pillow.webp" srcset="assets/img/pillow-640.webp 640w, assets/img/pillow-1080.webp 1080w, assets/img/pillow.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="" width="1600" height="1226" loading="lazy">
+          <img data-ledger-img="2" src="assets/img/white-bed.webp" srcset="assets/img/white-bed-640.webp 640w, assets/img/white-bed-1080.webp 1080w, assets/img/white-bed.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="" width="1600" height="1067" loading="lazy">
+          <img data-ledger-img="3" src="assets/img/item-towels.webp" srcset="assets/img/item-towels-640.webp 640w, assets/img/item-towels.webp 900w" sizes="(max-width: 960px) 92vw, 640px" alt="" width="900" height="990" loading="lazy">
+          <img data-ledger-img="4" src="assets/img/item-mat.webp" srcset="assets/img/item-mat-640.webp 640w, assets/img/item-mat.webp 900w" sizes="(max-width: 960px) 92vw, 640px" alt="" width="900" height="786" loading="lazy">
         </div>
-        <ul class="ledger__list" role="list">
+        <div class="ledger__body">
+          <h2 id="hotelsTitle">Hotel linen</h2>
+          <p class="ledger__intro">Five things every room needs. Tell us how your laundry washes and we’ll suggest cloth to suit it.<span class="ledger__hint"> Choose one to see it.</span></p>
+          <ul class="ledger__list" role="list">
           <li>
-            <button class="ledger__item is-active" type="button" aria-pressed="true" data-img="assets/img/hotel-bed.webp">
+            <button class="ledger__item is-active" type="button" aria-pressed="true" data-index="0">
               <span class="ledger__name">Bed sheets &amp; pillowcases</span>
               <span class="ledger__spec">Flat and fitted sheets, shams and pillowcases in percale or sateen. Plain white, satin stripe or dobby.</span>
             </button>
+            <img class="ledger__inline" src="assets/img/item-bed.webp" srcset="assets/img/item-bed-640.webp 640w, assets/img/item-bed.webp 1000w" sizes="(max-width: 960px) 92vw, 640px" alt="A hotel bed made up in white with a checked runner" width="1000" height="1100" loading="lazy">
           </li>
           <li>
-            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/pillow.webp">
+            <button class="ledger__item" type="button" aria-pressed="false" data-index="1">
               <span class="ledger__name">Pillows</span>
               <span class="ledger__spec">Microfibre and hollow-fibre fills in soft, medium and firm, with zipped protectors for longer life.</span>
             </button>
+            <img class="ledger__inline" src="assets/img/pillow.webp" srcset="assets/img/pillow-640.webp 640w, assets/img/pillow-1080.webp 1080w, assets/img/pillow.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A plump white pillow" width="1600" height="1226" loading="lazy">
           </li>
           <li>
-            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/white-bed.webp">
+            <button class="ledger__item" type="button" aria-pressed="false" data-index="2">
               <span class="ledger__name">Duvets &amp; duvet covers</span>
               <span class="ledger__spec">Box-stitched duvets in room-matched weights, with covers in the same weave as your sheets.</span>
             </button>
+            <img class="ledger__inline" src="assets/img/white-bed.webp" srcset="assets/img/white-bed-640.webp 640w, assets/img/white-bed-1080.webp 1080w, assets/img/white-bed.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A white duvet spread over a bed" width="1600" height="1067" loading="lazy">
           </li>
           <li>
-            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/bathroom.webp">
+            <button class="ledger__item" type="button" aria-pressed="false" data-index="3">
               <span class="ledger__name">Bath towels</span>
               <span class="ledger__spec">Bath sheets, bath, hand and face towels in combed cotton terry, with dobby borders and logo options.</span>
             </button>
+            <img class="ledger__inline" src="assets/img/item-towels.webp" srcset="assets/img/item-towels-640.webp 640w, assets/img/item-towels.webp 900w" sizes="(max-width: 960px) 92vw, 640px" alt="Grey and white towels on a rail" width="900" height="990" loading="lazy">
           </li>
           <li>
-            <button class="ledger__item" type="button" aria-pressed="false" data-img="assets/img/bathtub.webp">
+            <button class="ledger__item" type="button" aria-pressed="false" data-index="4">
               <span class="ledger__name">Bath mats</span>
               <span class="ledger__spec">Heavy terry and loop-pile mats that dry fast and stay flat on wet marble.</span>
             </button>
+            <img class="ledger__inline" src="assets/img/item-mat.webp" srcset="assets/img/item-mat-640.webp 640w, assets/img/item-mat.webp 900w" sizes="(max-width: 960px) 92vw, 640px" alt="A patterned mat beside a bath" width="900" height="786" loading="lazy">
           </li>
-        </ul>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <!-- Baby -->
-    <section class="baby" id="baby" aria-labelledby="babyTitle">
-      <figure class="baby__media">
-        <img src="assets/img/baby-feet.webp" alt="A newborn's feet peeking out of a soft white blanket" width="1600" height="1067" loading="lazy">
-      </figure>
-      <div class="baby__copy">
-        <h2 id="babyTitle">Softer, for the smallest guests</h2>
-        <p>The same care we put into hotel linen goes into our baby range: soft cottons, gentle finishes and seams that sit flat against skin.</p>
-        <ul class="tick-list">
-          <li>Muslin swaddles and wraps</li>
-          <li>Crib sheets and cot bumpers</li>
-          <li>Hooded towels and washcloths</li>
-          <li>Baby blankets and quilts</li>
-        </ul>
-        <a class="btn btn--line" href="#contact">Ask about the baby range</a>
+    <!-- Linen designer -->
+    <section class="studio" id="design" aria-labelledby="designTitle" data-studio>
+      <div class="studio__stage">
+        <canvas class="studio__canvas" id="linenCanvas" role="img" aria-label="Preview of your pillowcase and towels"></canvas>
+        <div class="studio__flat" aria-hidden="true"><span></span></div>
+        <canvas id="weaveCanvas" width="264" height="264" aria-hidden="true"></canvas>
+      </div>
+      <div class="studio__panel">
+        <h2 id="designTitle">Design your own set</h2>
+        <p class="studio__intro">Choose a weave, a colour and a trim, then add your hotel’s initials. Send it with your enquiry and we’ll advise on a sample.</p>
+        <form class="studio__form" id="studioForm">
+          <fieldset>
+            <legend>Weave</legend>
+            <div class="pills">
+              <label><input type="radio" name="weave" value="percale" checked><span>Percale</span></label>
+              <label><input type="radio" name="weave" value="sateen"><span>Sateen</span></label>
+              <label><input type="radio" name="weave" value="stripe"><span>Satin stripe</span></label>
+              <label><input type="radio" name="weave" value="dobby"><span>Dobby</span></label>
+            </div>
+            <p class="studio__note" id="weaveNote" aria-live="polite"></p>
+          </fieldset>
+          <fieldset>
+            <legend>Cloth colour</legend>
+            <div class="dots">
+              <label><input type="radio" name="cloth" value="White" data-hex="#FFFFFF" checked><span class="dot" style="--c: #FFFFFF" aria-hidden="true"></span><span class="dot__name">White</span></label>
+              <label><input type="radio" name="cloth" value="Ivory" data-hex="#F4ECDC"><span class="dot" style="--c: #F4ECDC" aria-hidden="true"></span><span class="dot__name">Ivory</span></label>
+              <label><input type="radio" name="cloth" value="Sand" data-hex="#DDCBB0"><span class="dot" style="--c: #DDCBB0" aria-hidden="true"></span><span class="dot__name">Sand</span></label>
+              <label><input type="radio" name="cloth" value="Sage" data-hex="#B9C6B0"><span class="dot" style="--c: #B9C6B0" aria-hidden="true"></span><span class="dot__name">Sage</span></label>
+              <label><input type="radio" name="cloth" value="Slate" data-hex="#8E9BA6"><span class="dot" style="--c: #8E9BA6" aria-hidden="true"></span><span class="dot__name">Slate</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Piping and lettering</legend>
+            <div class="dots">
+              <label><input type="radio" name="trim" value="Leaf green" data-hex="#1D7A33" checked><span class="dot" style="--c: #1D7A33" aria-hidden="true"></span><span class="dot__name">Leaf green</span></label>
+              <label><input type="radio" name="trim" value="Walnut" data-hex="#5A2F1A"><span class="dot" style="--c: #5A2F1A" aria-hidden="true"></span><span class="dot__name">Walnut</span></label>
+              <label><input type="radio" name="trim" value="Gold" data-hex="#B08A3E"><span class="dot" style="--c: #B08A3E" aria-hidden="true"></span><span class="dot__name">Gold</span></label>
+              <label><input type="radio" name="trim" value="Navy" data-hex="#1F3358"><span class="dot" style="--c: #1F3358" aria-hidden="true"></span><span class="dot__name">Navy</span></label>
+              <label><input type="radio" name="trim" value="Charcoal" data-hex="#34383B"><span class="dot" style="--c: #34383B" aria-hidden="true"></span><span class="dot__name">Charcoal</span></label>
+              <label><input type="radio" name="trim" value="None"><span class="dot dot--none" aria-hidden="true"></span><span class="dot__name">None</span></label>
+            </div>
+          </fieldset>
+          <div class="field studio__initials">
+            <label for="initials">Hotel initials <span class="optional">(up to 4 characters)</span></label>
+            <input id="initials" name="initials" type="text" maxlength="4" value="AARA" autocomplete="off" spellcheck="false" autocapitalize="characters">
+            <label class="tick"><input type="checkbox" id="ownLogo"><span>We’ll send our own logo instead</span></label>
+          </div>
+        </form>
+        <div class="studio__actions">
+          <button class="btn btn--solid" type="button" id="addDesign">Add this design to my enquiry</button>
+          <button class="btn btn--line" type="button" id="saveDesign">Save the picture</button>
+        </div>
+        <p class="status" id="studioStatus" role="status"></p>
+        <p class="studio__fine">Screen colours are a guide. We match cloth to your swatch or colour reference.</p>
       </div>
     </section>
 
-    <!-- Kitchen linen (client's own designs, from KITCHEN LINEN CAD) -->
-    <section class="kitchen" id="kitchen" aria-labelledby="kitchenTitle">
-      <div class="section-head">
-        <h2 id="kitchenTitle">Kitchen linen in matching sets</h2>
-        <p>Each design comes as a full set: an apron, a quilted oven mitt, a pot holder and three tea towels in a check, a plain and a print. Pick a design to see the set.</p>
+    <!-- Quantity calculator -->
+    <section class="qty" id="quantities" aria-labelledby="qtyTitle">
+      <div class="qty__inner" id="qty">
+        <div class="qty__controls">
+          <h2 id="qtyTitle">How much linen do you need?</h2>
+          <p class="qty__intro">Enter your rooms for a starting list. We’ll check it with you before quoting.</p>
+          <div class="qty__steppers">
+            <div class="stepper">
+              <label for="qKing">King rooms</label>
+              <div class="stepper__box">
+                <button type="button" data-step="-1" data-for="qKing" aria-label="Fewer: king rooms">&minus;</button>
+                <input id="qKing" type="number" inputmode="numeric" min="0" max="2000" value="60">
+                <button type="button" data-step="1" data-for="qKing" aria-label="More: king rooms">+</button>
+              </div>
+            </div>
+            <div class="stepper">
+              <label for="qTwin">Twin rooms</label>
+              <div class="stepper__box">
+                <button type="button" data-step="-1" data-for="qTwin" aria-label="Fewer: twin rooms">&minus;</button>
+                <input id="qTwin" type="number" inputmode="numeric" min="0" max="2000" value="40">
+                <button type="button" data-step="1" data-for="qTwin" aria-label="More: twin rooms">+</button>
+              </div>
+            </div>
+            <div class="stepper">
+              <label for="qPar">Sets per room</label>
+              <div class="stepper__box">
+                <button type="button" data-step="-1" data-for="qPar" aria-label="Fewer: sets per room">&minus;</button>
+                <input id="qPar" type="number" inputmode="numeric" min="1" max="6" value="3" aria-describedby="parHint">
+                <button type="button" data-step="1" data-for="qPar" aria-label="More: sets per room">+</button>
+              </div>
+            </div>
+            <div class="stepper">
+              <label for="qSpare">Spares, %</label>
+              <div class="stepper__box">
+                <button type="button" data-step="-1" data-for="qSpare" aria-label="Fewer: spares">&minus;</button>
+                <input id="qSpare" type="number" inputmode="numeric" min="0" max="50" value="5">
+                <button type="button" data-step="1" data-for="qSpare" aria-label="More: spares">+</button>
+              </div>
+            </div>
+          </div>
+          <p class="qty__hint" id="parHint">Three sets is a common choice: one on the bed, one in the laundry, one on the shelf.</p>
+          <details class="qty__details">
+            <summary>Change what goes in each room</summary>
+            <table>
+              <thead><tr><th scope="col">Item</th><th scope="col">King</th><th scope="col">Twin</th></tr></thead>
+              <tbody>
+                <tr data-row="Flat sheets" data-sized data-par="1">
+                  <th scope="row">Flat sheets</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-king aria-label="Flat sheets per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="4" data-twin aria-label="Flat sheets per twin room"></td>
+                </tr>
+                <tr data-row="Duvet covers" data-sized data-par="1">
+                  <th scope="row">Duvet covers</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="1" data-king aria-label="Duvet covers per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Duvet covers per twin room"></td>
+                </tr>
+                <tr data-row="Pillowcases" data-par="1">
+                  <th scope="row">Pillowcases</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="4" data-king aria-label="Pillowcases per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="4" data-twin aria-label="Pillowcases per twin room"></td>
+                </tr>
+                <tr data-row="Bath towels" data-par="1">
+                  <th scope="row">Bath towels</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-king aria-label="Bath towels per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Bath towels per twin room"></td>
+                </tr>
+                <tr data-row="Hand towels" data-par="1">
+                  <th scope="row">Hand towels</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-king aria-label="Hand towels per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Hand towels per twin room"></td>
+                </tr>
+                <tr data-row="Face towels" data-par="1">
+                  <th scope="row">Face towels</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-king aria-label="Face towels per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Face towels per twin room"></td>
+                </tr>
+                <tr data-row="Bath mats" data-par="1">
+                  <th scope="row">Bath mats</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="1" data-king aria-label="Bath mats per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="1" data-twin aria-label="Bath mats per twin room"></td>
+                </tr>
+                <tr data-row="Duvets" data-sized data-par="0">
+                  <th scope="row">Duvets</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="1" data-king aria-label="Duvets per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Duvets per twin room"></td>
+                </tr>
+                <tr data-row="Pillows" data-par="0">
+                  <th scope="row">Pillows</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="4" data-king aria-label="Pillows per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="4" data-twin aria-label="Pillows per twin room"></td>
+                </tr>
+                <tr data-row="Mattress protectors" data-sized data-par="0">
+                  <th scope="row">Mattress protectors</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="1" data-king aria-label="Mattress protectors per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="2" data-twin aria-label="Mattress protectors per twin room"></td>
+                </tr>
+                <tr data-row="Bathrobes" data-par="1">
+                  <th scope="row">Bathrobes</th>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="0" data-king aria-label="Bathrobes per king room"></td>
+                  <td><input type="number" inputmode="numeric" min="0" max="20" value="0" data-twin aria-label="Bathrobes per twin room"></td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+        </div>
+        <div class="slip">
+          <h3>Your linen list</h3>
+          <p class="slip__rooms" id="slipRooms"></p>
+          <dl class="slip__list" id="slipList"></dl>
+          <p class="slip__fine">An estimate for you to adjust. Duvets, pillows and protectors are counted as one set.</p>
+          <button class="btn btn--solid" type="button" id="addQty">Add this list to my enquiry</button>
+          <p class="status" id="qtyStatus" role="status"></p>
+        </div>
       </div>
+    </section>
 
-      <div class="kitchen__sets" data-tabs>
-        <div class="kset" role="tablist" aria-label="Kitchen linen designs">
-          <button role="tab" id="ktab-orange" aria-controls="kpanel-orange" aria-selected="true">
-            <span class="kset__dots" aria-hidden="true"><span style="background:#5F7662"></span><span style="background:#E06F43"></span><span style="background:#A94D3E"></span><span style="background:#1F1B1C"></span></span>
-            <span class="kset__name">Orange grove</span>
-            <span class="kset__code">Design 01</span>
-          </button>
-          <button role="tab" id="ktab-fish" aria-controls="kpanel-fish" aria-selected="false" tabindex="-1">
-            <span class="kset__dots" aria-hidden="true"><span style="background:#63AEC5"></span><span style="background:#010101"></span></span>
-            <span class="kset__name">Little fish</span>
-            <span class="kset__code">Design 02</span>
-          </button>
-          <button role="tab" id="ktab-plant" aria-controls="kpanel-plant" aria-selected="false" tabindex="-1">
-            <span class="kset__dots" aria-hidden="true"><span style="background:#3B1C00"></span><span style="background:#314720"></span></span>
-            <span class="kset__name">Potted plant</span>
-            <span class="kset__code">Design 03</span>
-          </button>
+    <!-- Process -->
+    <section class="process" id="process" aria-labelledby="processTitle">
+      <div class="process__inner">
+        <div class="process__head">
+          <h2 id="processTitle">How a hotel order works</h2>
+          <p>From the first room count to the last carton, one team looks after your order.</p>
         </div>
-        <div class="kpanel" role="tabpanel" id="kpanel-orange" aria-labelledby="ktab-orange">
-          <p class="kpanel__desc">Orange grove: oranges and leaves on white, with sage green trims.</p>
-          <div class="kpanel__grid">
-            <figure class="kcard kcard--apron">
-              <img src="assets/img/kitchen/k1-apron.webp" alt="Apron in the orange-and-leaf print with a sage green pocket and neck strap" width="640" height="1704" loading="lazy">
-              <figcaption>Apron</figcaption>
-            </figure>
-            <figure class="kcard kcard--mitt">
-              <img src="assets/img/kitchen/k1-mitt.webp" alt="Quilted oven mitt and pot holder, orange-and-leaf print on the front and sage green on the back" width="700" height="1468" loading="lazy">
-              <figcaption>Oven mitt &amp; pot holder</figcaption>
-            </figure>
-            <figure class="kcard kcard--fold">
-              <img src="assets/img/kitchen/k1-fold.webp" alt="Three folded tea towels: check, plain sage green and orange-and-leaf print" width="700" height="755" loading="lazy">
-              <figcaption>Tea towel set, folded</figcaption>
-            </figure>
-            <figure class="kcard kcard--towels">
-              <img src="assets/img/kitchen/k1-towels.webp" alt="The three tea towels laid flat: a check, a plain sage green and the orange-and-leaf print" width="1400" height="653" loading="lazy">
-              <figcaption>Tea towels laid flat: check, plain and print</figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="kpanel" role="tabpanel" id="kpanel-fish" aria-labelledby="ktab-fish" hidden>
-          <p class="kpanel__desc">Little fish: blue and black fish on white, with sea blue trims.</p>
-          <div class="kpanel__grid">
-            <figure class="kcard kcard--apron">
-              <img src="assets/img/kitchen/k2-apron.webp" alt="Apron in the fish print with a sea blue pocket and neck strap" width="640" height="1704" loading="lazy">
-              <figcaption>Apron</figcaption>
-            </figure>
-            <figure class="kcard kcard--mitt">
-              <img src="assets/img/kitchen/k2-mitt.webp" alt="Quilted oven mitt and pot holder, fish print on the front and sea blue on the back" width="700" height="1468" loading="lazy">
-              <figcaption>Oven mitt &amp; pot holder</figcaption>
-            </figure>
-            <figure class="kcard kcard--fold">
-              <img src="assets/img/kitchen/k2-fold.webp" alt="Three folded tea towels: check, plain sea blue and fish print" width="700" height="687" loading="lazy">
-              <figcaption>Tea towel set, folded</figcaption>
-            </figure>
-            <figure class="kcard kcard--towels">
-              <img src="assets/img/kitchen/k2-towels.webp" alt="The three tea towels laid flat: a check, a plain sea blue and the fish print" width="1400" height="656" loading="lazy">
-              <figcaption>Tea towels laid flat: check, plain and print</figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="kpanel" role="tabpanel" id="kpanel-plant" aria-labelledby="ktab-plant" hidden>
-          <p class="kpanel__desc">Potted plant: potted succulents on white, with chocolate brown trims.</p>
-          <div class="kpanel__grid">
-            <figure class="kcard kcard--apron">
-              <img src="assets/img/kitchen/k3-apron.webp" alt="Apron in the potted-plant print with a chocolate brown pocket and neck strap" width="640" height="1704" loading="lazy">
-              <figcaption>Apron</figcaption>
-            </figure>
-            <figure class="kcard kcard--mitt">
-              <img src="assets/img/kitchen/k3-mitt.webp" alt="Quilted oven mitt and pot holder, potted-plant print on the front and chocolate brown on the back" width="700" height="1468" loading="lazy">
-              <figcaption>Oven mitt &amp; pot holder</figcaption>
-            </figure>
-            <figure class="kcard kcard--fold">
-              <img src="assets/img/kitchen/k3-fold.webp" alt="Three folded tea towels: check, plain chocolate brown and potted-plant print" width="700" height="687" loading="lazy">
-              <figcaption>Tea towel set, folded</figcaption>
-            </figure>
-            <figure class="kcard kcard--towels">
-              <img src="assets/img/kitchen/k3-towels.webp" alt="The three tea towels laid flat: a check, a plain chocolate brown and the potted-plant print" width="1400" height="656" loading="lazy">
-              <figcaption>Tea towels laid flat: check, plain and print</figcaption>
-            </figure>
-          </div>
-        </div>
+        <ol class="steps" data-thread>
+          <li>
+            <h3>Tell us about your rooms</h3>
+            <p>Share bed sizes, room count, colours and how your laundry washes. We suggest fabrics and weights to match.</p>
+          </li>
+          <li>
+            <h3>Approve samples</h3>
+            <p>You receive fabric swatches and finished samples with your logo or piping, so you can feel them before you commit.</p>
+          </li>
+          <li>
+            <h3>We make your order</h3>
+            <p>Your order is made in Karur and checked against the sample you approved.</p>
+          </li>
+          <li>
+            <h3>Packed and delivered</h3>
+            <p>Each piece is inspected, folded and packed by room or by floor, ready for your housekeeping team.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -257,7 +393,7 @@
         </div>
 
         <div class="rooms__panel" role="tabpanel" id="panel-bed" aria-labelledby="tab-bed">
-          <img src="assets/img/hero-suite.webp" alt="A made-up hotel bedroom with a grey bed runner" width="1600" height="1067" loading="lazy">
+          <img src="assets/img/hotel-bed.webp" srcset="assets/img/hotel-bed-640.webp 640w, assets/img/hotel-bed-1080.webp 1080w, assets/img/hotel-bed.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A classic hotel suite with drapes, a sofa and a made-up bed" width="1600" height="1200" loading="lazy">
           <ul>
             <li>Bed sheets and pillowcases, fitted and flat sheets, shams</li>
             <li>Duvet covers, quilts and comforters</li>
@@ -267,7 +403,7 @@
           </ul>
         </div>
         <div class="rooms__panel" role="tabpanel" id="panel-bath" aria-labelledby="tab-bath" hidden>
-          <img src="assets/img/spa.webp" alt="A spa guest relaxing with a towel wrapped around her hair" width="1400" height="933" loading="lazy">
+          <img src="assets/img/bathtub.webp" srcset="assets/img/bathtub-640.webp 640w, assets/img/bathtub-1080.webp 1080w, assets/img/bathtub.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A bright bathroom with grey and white towels hanging beside a freestanding bath" width="1600" height="1068" loading="lazy">
           <ul>
             <li>Bath towels, hand towels and washcloths in terry or waffle weave</li>
             <li>Bathrobes</li>
@@ -276,7 +412,7 @@
           </ul>
         </div>
         <div class="rooms__panel" role="tabpanel" id="panel-kitchen" aria-labelledby="tab-kitchen" hidden>
-          <img src="assets/img/dining.webp" alt="A bright dining room with green chairs around a long table" width="1600" height="1067" loading="lazy">
+          <img src="assets/img/dining.webp" srcset="assets/img/dining-640.webp 640w, assets/img/dining-1080.webp 1080w, assets/img/dining.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A bright dining room with green chairs around a long table" width="1600" height="900" loading="lazy">
           <ul>
             <li>Tablecloths, table runners and placemats</li>
             <li>Cloth napkins and coasters</li>
@@ -286,7 +422,7 @@
           </ul>
         </div>
         <div class="rooms__panel" role="tabpanel" id="panel-window" aria-labelledby="tab-window" hidden>
-          <img src="assets/img/curtains.webp" alt="Floor-length grey curtains beside a hotel bed" width="1600" height="1067" loading="lazy">
+          <img src="assets/img/curtains.webp" srcset="assets/img/curtains-640.webp 640w, assets/img/curtains-1080.webp 1080w, assets/img/curtains.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="Floor-length grey curtains beside a hotel bed" width="1600" height="1200" loading="lazy">
           <ul>
             <li>Curtains, drapes, valances, blinds and shades</li>
             <li>Upholstery fabrics, sofa throws and chair covers</li>
@@ -294,7 +430,7 @@
           </ul>
         </div>
         <div class="rooms__panel" role="tabpanel" id="panel-floor" aria-labelledby="tab-floor" hidden>
-          <img src="assets/img/rug.webp" alt="A woven rug partly rolled up on a wooden floor" width="1600" height="1067" loading="lazy">
+          <img src="assets/img/rug.webp" srcset="assets/img/rug-640.webp 640w, assets/img/rug-1080.webp 1080w, assets/img/rug.webp 1600w" sizes="(max-width: 960px) 92vw, 640px" alt="A woven rug partly rolled up on a wooden floor" width="1600" height="1200" loading="lazy">
           <ul>
             <li>Carpets and rugs</li>
             <li>Floor mats and runners</li>
@@ -304,37 +440,117 @@
       </div>
     </section>
 
-    <!-- Process -->
-    <section class="process" id="process" aria-labelledby="processTitle">
+    <!-- Kitchen linen (client's own designs, from KITCHEN LINEN CAD) -->
+    <section class="kitchen" id="kitchen" aria-labelledby="kitchenTitle">
       <div class="section-head">
-        <h2 id="processTitle">How a hotel order works</h2>
-        <p>From the first room count to the last carton, one team looks after your order.</p>
+        <h2 id="kitchenTitle">Kitchen linen in matching sets</h2>
+        <p>Each design comes as a full set: an apron, a quilted oven mitt, a pot holder and three tea towels in a check, a plain and a print.</p>
       </div>
-      <ol class="steps">
-        <li>
-          <h3>Tell us about your rooms</h3>
-          <p>Share bed sizes, room count, colours and how your laundry washes. We suggest fabrics and weights to match.</p>
-        </li>
-        <li>
-          <h3>Approve samples</h3>
-          <p>You receive fabric swatches and finished samples with your logo or piping, so you can feel them before you commit.</p>
-        </li>
-        <li>
-          <h3>We make your order</h3>
-          <p>Weaving, cutting, stitching and finishing in Karur, with checks at each stage against your approved sample.</p>
-        </li>
-        <li>
-          <h3>Packed and delivered</h3>
-          <p>Each piece is inspected, folded and packed by room or by floor, ready for your housekeeping team.</p>
-        </li>
-      </ol>
+
+      <div class="kitchen__sets" data-tabs data-kitchen>
+        <div class="kset" role="tablist" aria-label="Kitchen linen designs">
+          <button role="tab" id="ktab-orange" aria-controls="kpanel-orange" aria-selected="true" data-tint="#E7EEE6">
+            <span class="kset__swatches" aria-hidden="true">
+              <img src="assets/img/kitchen/sw1-check.webp" alt="" width="300" height="300">
+              <img src="assets/img/kitchen/sw1-print.webp" alt="" width="300" height="300">
+            </span>
+            <span class="kset__name">Orange grove</span>
+            <span class="kset__code">Design 01</span>
+          </button>
+          <button role="tab" id="ktab-fish" aria-controls="kpanel-fish" aria-selected="false" tabindex="-1" data-tint="#E4F0F3">
+            <span class="kset__swatches" aria-hidden="true">
+              <img src="assets/img/kitchen/sw2-check.webp" alt="" width="300" height="300">
+              <img src="assets/img/kitchen/sw2-print.webp" alt="" width="300" height="300">
+            </span>
+            <span class="kset__name">Little fish</span>
+            <span class="kset__code">Design 02</span>
+          </button>
+          <button role="tab" id="ktab-plant" aria-controls="kpanel-plant" aria-selected="false" tabindex="-1" data-tint="#EFE9E2">
+            <span class="kset__swatches" aria-hidden="true">
+              <img src="assets/img/kitchen/sw3-check.webp" alt="" width="300" height="300">
+              <img src="assets/img/kitchen/sw3-print.webp" alt="" width="300" height="300">
+            </span>
+            <span class="kset__name">Potted plant</span>
+            <span class="kset__code">Design 03</span>
+          </button>
+        </div>
+        <div class="kstage" style="--tint: #E7EEE6">
+          <div class="kpanel" role="tabpanel" id="kpanel-orange" aria-labelledby="ktab-orange">
+            <figure class="kitem kitem--apron">
+              <img src="assets/img/kitchen/k1-apron.webp" alt="Apron in the orange-and-leaf print with a sage green pocket and neck strap" width="640" height="1704" loading="lazy">
+              <figcaption>Apron</figcaption>
+            </figure>
+            <figure class="kitem kitem--fold">
+              <img src="assets/img/kitchen/k1-fold.webp" alt="Three folded tea towels: check, plain sage green and orange-and-leaf print" width="700" height="755" loading="lazy">
+              <figcaption>Tea towels, set of three</figcaption>
+            </figure>
+            <figure class="kitem kitem--mitt">
+              <img src="assets/img/kitchen/k1-mitt.webp" alt="Quilted oven mitt and pot holder, orange-and-leaf print on the front and sage green on the back" width="700" height="1468" loading="lazy">
+              <figcaption>Oven mitt &amp; pot holder</figcaption>
+            </figure>
+            <p class="kpanel__note">Orange grove: oranges and leaves on white, with sage green trims</p>
+          </div>
+          <div class="kpanel" role="tabpanel" id="kpanel-fish" aria-labelledby="ktab-fish" hidden>
+            <figure class="kitem kitem--apron">
+              <img src="assets/img/kitchen/k2-apron.webp" alt="Apron in the fish print with a sea blue pocket and neck strap" width="640" height="1704" loading="lazy">
+              <figcaption>Apron</figcaption>
+            </figure>
+            <figure class="kitem kitem--fold">
+              <img src="assets/img/kitchen/k2-fold.webp" alt="Three folded tea towels: check, plain sea blue and fish print" width="700" height="687" loading="lazy">
+              <figcaption>Tea towels, set of three</figcaption>
+            </figure>
+            <figure class="kitem kitem--mitt">
+              <img src="assets/img/kitchen/k2-mitt.webp" alt="Quilted oven mitt and pot holder, fish print on the front and sea blue on the back" width="700" height="1468" loading="lazy">
+              <figcaption>Oven mitt &amp; pot holder</figcaption>
+            </figure>
+            <p class="kpanel__note">Little fish: blue and black fish on white, with sea blue trims</p>
+          </div>
+          <div class="kpanel" role="tabpanel" id="kpanel-plant" aria-labelledby="ktab-plant" hidden>
+            <figure class="kitem kitem--apron">
+              <img src="assets/img/kitchen/k3-apron.webp" alt="Apron in the potted-plant print with a chocolate brown pocket and neck strap" width="640" height="1704" loading="lazy">
+              <figcaption>Apron</figcaption>
+            </figure>
+            <figure class="kitem kitem--fold">
+              <img src="assets/img/kitchen/k3-fold.webp" alt="Three folded tea towels: check, plain chocolate brown and potted-plant print" width="700" height="687" loading="lazy">
+              <figcaption>Tea towels, set of three</figcaption>
+            </figure>
+            <figure class="kitem kitem--mitt">
+              <img src="assets/img/kitchen/k3-mitt.webp" alt="Quilted oven mitt and pot holder, potted-plant print on the front and chocolate brown on the back" width="700" height="1468" loading="lazy">
+              <figcaption>Oven mitt &amp; pot holder</figcaption>
+            </figure>
+            <p class="kpanel__note">Potted plant: potted succulents on white, with chocolate brown trims</p>
+          </div>
+        </div>
+        <div class="kitchen__actions">
+          <button class="btn btn--line" type="button" id="addKitchen">Add Orange grove to my enquiry</button>
+          <p class="status" id="kitchenStatus" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Baby -->
+    <section class="baby" id="baby" aria-labelledby="babyTitle">
+      <figure class="baby__media">
+        <img src="assets/img/baby-feet.webp" srcset="assets/img/baby-feet-640.webp 640w, assets/img/baby-feet-1080.webp 1080w, assets/img/baby-feet.webp 1600w" sizes="(max-width: 960px) 100vw, 50vw" alt="A newborn's feet peeking out of a soft white blanket" width="1600" height="1067" loading="lazy">
+      </figure>
+      <div class="baby__copy">
+        <h2 id="babyTitle">Softer, for the smallest guests</h2>
+        <p>The same care we put into hotel linen goes into our baby range: soft cottons, gentle finishes and seams that sit flat against skin.</p>
+        <ul class="tick-list">
+          <li>Muslin swaddles and wraps</li>
+          <li>Crib sheets</li>
+          <li>Hooded towels and washcloths</li>
+          <li>Baby blankets and quilts</li>
+        </ul>
+        <a class="btn btn--line" href="#contact">Ask about the baby range</a>
+      </div>
     </section>
 
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contactTitle">
       <div class="contact__info">
         <h2 id="contactTitle">Request a quote</h2>
-        <p>Tell us what you need and we'll reply with fabric options, samples and pricing.</p>
+        <p>Tell us what you need and we’ll reply with fabric options, samples and pricing.</p>
 
         <div class="addresses">
           <address>
@@ -362,6 +578,10 @@
       </div>
 
       <form class="enquiry" id="enquiry" novalidate>
+        <div class="attached" id="attached" hidden>
+          <h3>Going with your enquiry</h3>
+          <ul id="attachedList"></ul>
+        </div>
         <div class="field">
           <label for="fName">Your name</label>
           <input id="fName" name="name" type="text" autocomplete="name" required>
@@ -373,8 +593,8 @@
         </div>
         <div class="field">
           <label for="fPhone">Phone or email</label>
-          <input id="fPhone" name="contact" type="text" autocomplete="tel" required>
-          <p class="field__error" id="fPhoneErr" hidden>Add a phone number or email address so we can reply.</p>
+          <input id="fPhone" name="contact" type="text" autocomplete="off" spellcheck="false" required>
+          <p class="field__error" id="fPhoneErr" hidden>Enter an email address, or a phone number with at least 8 digits.</p>
         </div>
         <fieldset class="field">
           <legend>What are you looking for?</legend>
@@ -382,13 +602,14 @@
             <label><input type="checkbox" name="need" value="Bed linen"><span>Bed linen</span></label>
             <label><input type="checkbox" name="need" value="Pillows &amp; duvets"><span>Pillows &amp; duvets</span></label>
             <label><input type="checkbox" name="need" value="Bath towels &amp; mats"><span>Bath towels &amp; mats</span></label>
+            <label><input type="checkbox" name="need" value="Kitchen linen"><span>Kitchen linen</span></label>
             <label><input type="checkbox" name="need" value="Baby range"><span>Baby range</span></label>
             <label><input type="checkbox" name="need" value="Other home textiles"><span>Other home textiles</span></label>
           </div>
         </fieldset>
         <div class="field">
           <label for="fMsg">Details <span class="optional">(optional)</span></label>
-          <textarea id="fMsg" name="message" rows="4" placeholder="e.g. 120 rooms, king and twin beds, white with green piping"></textarea>
+          <textarea id="fMsg" name="message" rows="4" placeholder="e.g. 120 rooms, king and twin beds, needed by March…"></textarea>
         </div>
         <div class="enquiry__actions">
           <button class="btn btn--solid" type="submit" data-send="whatsapp">Send on WhatsApp</button>
@@ -403,12 +624,15 @@
     <img src="assets/img/logo-full.webp" alt="Aara Home Fashions" width="160" height="139" loading="lazy">
     <p>Hotel and home textiles, made in Karur, Tamil Nadu.</p>
     <p class="site-footer__small">&copy; <span id="year">2026</span> Aara Home Fashions</p>
+    <button class="replay" type="button" id="replayIntro">Play the curtain again</button>
   </footer>
 
   <a class="wa-float" href="https://wa.me/918838479961" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
     <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
   </a>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/cloth.js?v=4" defer></script>
+  <script src="js/main.js?v=4" defer></script>
+  <script src="js/planner.js?v=4" defer></script>
 </body>
 </html>
